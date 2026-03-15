@@ -1,0 +1,20 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 5122,
+      "minecraft:walk_one_cm": 278,
+      "minecraft:total_world_time": 7385,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 3612,
+      "minecraft:interact_with_anvil": 3,
+      "minecraft:horse_one_cm": 18958,
+      "minecraft:play_time": 5122,
+      "minecraft:jump": 1,
+      "minecraft:time_since_death": 5122
+    },
+    "minecraft:used": {
+      "minecraft:anvil": 1
+    }
+  },
+  "DataVersion": 4671
+}
