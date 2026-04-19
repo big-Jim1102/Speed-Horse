@@ -2,7 +2,7 @@ package dalton.speedhorse.datagen;
 
 import dalton.speedhorse.ModEnchantments;
 import dalton.speedhorse.ModItemTags;
-import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
+import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricDynamicRegistryProvider;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.Registries;
@@ -18,7 +18,7 @@ import net.minecraft.world.item.enchantment.effects.EnchantmentAttributeEffect;
 import java.util.concurrent.CompletableFuture;
 
 public class ModEnchantmentProvider extends FabricDynamicRegistryProvider {
-	public ModEnchantmentProvider(FabricDataOutput output, CompletableFuture<HolderLookup.Provider> registriesFuture) {
+	public ModEnchantmentProvider(FabricPackOutput output, CompletableFuture<HolderLookup.Provider> registriesFuture) {
 		super(output, registriesFuture);
 	}
 
